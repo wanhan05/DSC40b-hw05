@@ -1,6 +1,6 @@
 def mode(numbers):
     freq={}
-    for num in nubers:
+    for num in numbers:
         freq[num]=freq.get(num,0)+1
 
     max=-1
